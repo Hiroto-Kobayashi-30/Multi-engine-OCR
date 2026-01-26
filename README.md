@@ -15,13 +15,13 @@ This repository contains a clean, production-ready set of OCR (Optical Character
 ## 🛠️ Available OCR Engines
 
 ### 1. Docling OCR (`docling`)
-![Docling Illustration](assets/docling.png)
+![Docling Illustration](Multi-Engine-OCR\assets\docling.png)
 - **Base**: [IBM Docling](https://github.com/DS4SD/docling)
 - **Best for**: Standard digital and high-quality scanned PDFs.
 - **Output**: Clean Markdown with preserved table structures.
 
 ### 2. PaddleOCR (`paddle`)
-![PaddleOCR Illustration](assets/paddle.png)
+![PaddleOCR Illustration](Multi-Engine-OCR\assets\paddle.png)
 - **Base**: [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)
 - **Best for**: Multilingual support and documents with complex layouts or handwriting.
 - **Process**: Includes custom image preprocessing, de-skewing, and line merging.
@@ -38,7 +38,7 @@ This repository contains a clean, production-ready set of OCR (Optical Character
 1. **Clone the repository**:
    ```bash
    git clone <repo-url>
-   cd OCRs
+   cd Multi-Engine-OCR
    ```
 
 2. **Install dependencies**:
