@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# OCR Outputs
+output/
+outputs/
+scratch/
+Texts/
+Jsons/
+images/
+
+# System
+.DS_Store
+.idea/
+.vscode/

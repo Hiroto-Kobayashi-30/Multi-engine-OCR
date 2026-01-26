@@ -1,0 +1,12 @@
+docling
+paddleocr
+paddlepaddle-gpu  # or paddlepaddle for CPU
+opencv-python
+numpy
+pillow
+pdf2image
+pymupdf
+requests
+python-dotenv
+pycryptodome
+fitz
